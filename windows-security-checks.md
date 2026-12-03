@@ -22,7 +22,7 @@ All three firewall profiles were enabled.
 
     manage-bde -status C:
 
-The system drive was fully decrypted, with no active encryption or key protectors.
+The encryption check identified a potential security weakness related to data protection at rest.
 
 Without drive encryption, stored data may be accessible if someone gains physical access to the device.
 
