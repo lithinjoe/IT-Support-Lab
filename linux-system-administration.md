@@ -31,7 +31,7 @@ Checked the current user, home directory and group memberships. The user was a m
 
     df -h /
 
-The virtual Linux filesystem had 955 GB of available space and 1% disk usage.
+The virtual Linux filesystem reported 955 GiB of available space and 1% disk usage.
 
 ## Process monitoring
 
